@@ -1,4 +1,4 @@
-**Principal Component Analysis (PCA): Methodology**
+## **Principal Component Analysis (PCA): Methodology**
 
 PCA is used primarily for data compression by reducing the original
 dimension of the dataset. This transforms the original features onto a
@@ -23,7 +23,7 @@ and eigenvectors were easily extracted. Finally, computing the principal
 components was through transpose of the eigenvectors matrix W and the
 original standardized features as shown below.
 
-𝒀(𝒏) = 𝑾𝑻∗ 𝑿(𝒏)
+                                                                   𝒀(𝒏) = 𝑾𝑻∗ 𝑿(𝒏)
 
 The number of features obtained through the matrix multiplication
 remained 23, same as the number of eigenvalues and eigenvectors. These
@@ -33,7 +33,7 @@ allows the visualization of high dimensional data, later on this report,
 scatter plots of the data separated in classes is plotted for the first
 three principal components.
 
-**Principal Component Analysis on standardized features**
+## **Principal Component Analysis on standardized features**
 
 The figure below (Figure 1) shows the plot of the eigenvalues, Lr, vs r
 as a decreasing function where r corresponds to principal component
@@ -98,7 +98,7 @@ a 3D plot gives us an extra 8.4% of explained variance.
 **Table 1.** First 3 numerical eigenvalues along with its % of total
 variance and PVE.
 
-**3D Visualization for each pair of classes**
+## **3D Visualization for each pair of classes**
 
 So with the first three established PCA eigenvectors (V1, V2, V3), our
 data can be projected into 3 dimensional space. On the next page, six 3D
