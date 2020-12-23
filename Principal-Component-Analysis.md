@@ -23,7 +23,7 @@ and eigenvectors were easily extracted. Finally, computing the principal
 components was through transpose of the eigenvectors matrix W and the
 original standardized features as shown below.
 
-                                                                   𝒀(𝒏) = 𝑾𝑻∗ 𝑿(𝒏)
+𝒀(𝒏) = 𝑾𝑻∗ 𝑿(𝒏)
 
 The number of features obtained through the matrix multiplication
 remained 23, same as the number of eigenvalues and eigenvectors. These
