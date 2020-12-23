@@ -51,9 +51,7 @@ eigenvalues, also suggests that the data projected onto a
 one-dimensional line through the origin have a low sum of distances of
 the projected data points on a one-dimensional line to the origin.
 
-
-
-**Figure** **1.** Eigenvalues vs Number of Principal Components
+![image](https://user-images.githubusercontent.com/64944102/102964183-9f270700-44b0-11eb-9a4e-633104d60749.png)
 
 Figure 2 shows a plot of the Percentage of Variance Explained (PVE)
 against the r eigenvectors. The 23 PVE values were computed by dividing
@@ -77,10 +75,7 @@ to be computationally demanding, the original 23 standardized features
 will be used. However, the first three principal components will be used
 for visualization purposes.
 
-­­![](media/image2.png){width="5.34in" height="2.9in"}
-
-**Figure** **2.** Percentage of Variance Explained vs Principal
-Component Analysis Eigenvectors
+![image](https://user-images.githubusercontent.com/64944102/102964245-c087f300-44b0-11eb-9969-5f05fb9715ef.png)
 
 Table 1 below shows the first three eigenvalues, the percentage of the
 total variance each eigenvalue contributes, and also the cumulative
@@ -94,11 +89,11 @@ data represented on 23 features. A 2D plot can also be plotted that
 account for 47.7% of the variability using the first 2 eigenvectors but,
 a 3D plot gives us an extra 8.4% of explained variance.
 
-                            **r = 1**   **r = 2**   **r = 3**
-  ------------------------- ----------- ----------- -----------
-  **Eigenvalues**           6.5         4.5         1.9
-  **% of total variance**   28.1%       19.6%       8.4%
-  **PVE**                   28.1%       47.7%       56.0%
+ |                         | **r = 1** | **r = 2** | **r = 3** |
+ | ------------------------- | ----------- | ----------- | ----------- |
+ | **Eigenvalues**   |        6.5  |       4.5    |     1.9 |
+ |**% of total variance**  | 28.1%   |    19.6%    |   8.4%|
+ | **PVE**   |                28.1%   |    47.7%     |  56.0%|
 
 **Table 1.** First 3 numerical eigenvalues along with its % of total
 variance and PVE.
@@ -114,18 +109,7 @@ representation of the data in these plots serve as good visual tools to
 notice separability between classes, they are still far from perfect
 visualizations as it only contains 56% of the total variability.
 
-**3D Projections of classes using first 3 PC**
-
-![](media/image3.png){width="6.5in" height="1.7479166666666666in"}
-
-![](media/image4.png){width="6.5in" height="1.7479166666666666in"}
-
-![](media/image5.png){width="6.5in" height="1.7479166666666666in"}
-
-**Figure 3a (top left),3b (top right),3c (middle left),3d (middle
-right),3e (bottom left),3f (bottom right).** Each figure shows a pair of
-class color coded. Red for Center Backs (CB), Purple for Full Backs
-(FB), Cyan for Center Midfielders (CM) and Orange for (Strikers).
+![image](https://user-images.githubusercontent.com/64944102/102964646-c03c2780-44b1-11eb-8738-acc05ba546e4.png)
 
 By analyzing the figures above, it is difficult to conclude on classes
 that are definitely outstanding and separable from other classes. It can
