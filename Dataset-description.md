@@ -8,3 +8,8 @@ This dataset contains 21 features and 11,829 cases, where each case is a player.
 | --- | | --- | --- |
 | 1. Age | Numerical | A player's age in years. |
 | 2. Weight | Numerical | A player's weight in pounds. |
+
+| Command | Description |
+| --- | --- |
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
