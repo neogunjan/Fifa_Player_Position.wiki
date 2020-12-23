@@ -36,5 +36,5 @@ The dataset contain four classes. These classes span across all the outfield pos
 | Full Back (FB) | 2778 |
 | Striker (ST) | 2664 | 
 | Center Midfielder (CM)| 3299 | 
-| **Total:** | 11829 |
+| **Total:** | **11829** |
 
