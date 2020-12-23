@@ -5,7 +5,7 @@ The data used in the visualization, training and testing of the aforementioned m
 This dataset contains 21 features and 11,829 cases, where each case is a player. Out of the 21 features, only one is a categorical feature. The following table lists and provides a detailed description of the 21 features.
 
 | **Feature** | **Type** | **Description** |
-| --- | --- | --- |
+| ---- | ---- | ---- |
 | 1. Age | Numerical | A player's age in years. |
 | 2. Weight | Numerical | A player's weight in pounds. |
 | 3. Height | Numerical | A player's height in inches. |
