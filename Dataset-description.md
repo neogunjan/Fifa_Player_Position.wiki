@@ -27,3 +27,14 @@ This dataset contains 21 features and 11,829 cases, where each case is a player.
 | 19. Movement | Numerical | In game rating of a players ability to move into intelligent positions on the field during open play, based on real life performance. On a scale of 0 to 99. |
 | 20. BallControl | Numerical | In game rating of a players ball control ability based on real life performance. On a scale of 0 to 99. |
 | 21. Composure | Numerical | In game rating of a players composure based on real life performance. On a scale of 0 to 99. A higher value indicates a player can perform well when under pressure from opponents. |
+
+The dataset contain four classes. These classes span across all the outfield positions. The trained machine learning algorithms will use the features listed above to classify each case to a position. The classes “CB”, “FB”, “CM” and “ST” populate about 26.1%, 23.5%, 22.5% and 27.9% of the dataset respectively. Below is a table of the four classes and the size of each class. It can be noticed that the number of cases between the classes are approximately evenly distributed, so the classes are not extremely imbalanced to implement any more balancing techniques.
+
+| **Class** (Player Position) | **Number of cases** |
+| ---- | ---- |
+| Center Back (CB) | 3088 | 
+| Full Back (FB) | 2778 |
+| Striker (ST) | 2664 | 
+| Center Midfielder (CM)| 3299 | 
+| **Total:** | 11829 |
+
