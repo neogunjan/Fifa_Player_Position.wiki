@@ -20,10 +20,10 @@ This dataset contains 21 features and 11,829 cases, where each case is a player.
 | 12. Acceleration | Numerical | In game rating of a players acceleration based on real life performance. On a scale of 0 to 99. |
 | 13. ShortPassing | Numerical | In game rating of a players short passing ability based on real life performance. On a scale of 0 to 99. |
 | 14. LongPassing | Numerical | In game rating of a players long passing ability based on real life performance. On a scale of 0 to 99. |
-| 15. Balance | Numerical In game rating of a players balance based on real life performance. On a scale of 0 to 99. This attribute is needed for high physical performance in making quick turns and battles. |
+| 15. Balance | Numerical | In game rating of a players balance based on real life performance. On a scale of 0 to 99. This attribute is needed for high physical performance in making quick turns and battles. |
 | 16. Reactions | Numerical | In game rating that measures how quickly a player responds to on field situations around them. On a scale of 0 to 99. |
-| 17. Aggression | Numerical In game rating of a players aggression based on real life performance. On a scale of 0 to 99. |
-| 18. ShotPower | Numerical In game rating of a shooting power based on real life performance. On a scale of 0 to 99. |
+| 17. Aggression | Numerical | In game rating of a players aggression based on real life performance. On a scale of 0 to 99. |
+| 18. ShotPower | Numerical | In game rating of a shooting power based on real life performance. On a scale of 0 to 99. |
 | 19. Movement | Numerical | In game rating of a players ability to move into intelligent positions on the field during open play, based on real life performance. On a scale of 0 to 99. |
 | 20. BallControl | Numerical | In game rating of a players ball control ability based on real life performance. On a scale of 0 to 99. |
 | 21. Composure | Numerical | In game rating of a players composure based on real life performance. On a scale of 0 to 99. A higher value indicates a player can perform well when under pressure from opponents. |
