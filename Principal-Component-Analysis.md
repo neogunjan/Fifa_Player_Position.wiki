@@ -109,7 +109,7 @@ representation of the data in these plots serve as good visual tools to
 notice separability between classes, they are still far from perfect
 visualizations as it only contains 56% of the total variability.
 
-![image](https://user-images.githubusercontent.com/64944102/102964646-c03c2780-44b1-11eb-8738-acc05ba546e4.png)
+![image](https://user-images.githubusercontent.com/64944102/102964942-6ab44a80-44b2-11eb-8469-74ba27cf501f.png)
 
 By analyzing the figures above, it is difficult to conclude on classes
 that are definitely outstanding and separable from other classes. It can
